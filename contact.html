@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Contact Phantom Motors – Reach our team, visit our showroom, or connect with us on social media.">
+    <title>Contact Us – Phantom Motors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Page Loader -->
+    <div class="page-loader">
+        <div class="loader-text">Phantom Motors</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">PHANTOM <span>MOTORS</span></a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="models.html">Models</a>
+                <a href="performance.html">Performance</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="technology.html">Technology</a>
+                <a href="testdrive.html">Test Drive</a>
+                <a href="contact.html" class="active">Contact</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <!-- ==================== PAGE HEADER ==================== -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="gravity-fall">Contact Us</h1>
+            <p class="gravity-fall gravity-delay-2">We'd love to hear from you.</p>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid">
+
+                <!-- Left: Contact Info -->
+                <div class="reveal-left">
+                    <h2>Get in Touch</h2>
+                    <p>Have a question? Need more information about our models? Our world-class team is here to help.
+                    </p>
+
+                    <div class="contact-info-list">
+                        <div class="contact-info-item">
+                            <div class="icon">📍</div>
+                            <div class="info-text">
+                                <h4>Headquarters</h4>
+                                <p>Phantom Tower, Leopoldstraße 278<br>80807 Munich, Germany</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="icon">📞</div>
+                            <div class="info-text">
+                                <h4>Phone</h4>
+                                <p>+49 89 123 4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="icon">✉️</div>
+                            <div class="info-text">
+                                <h4>Email</h4>
+                                <p>concierge@phantommotors.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="icon">🕐</div>
+                            <div class="info-text">
+                                <h4>Showroom Hours</h4>
+                                <p>Mon–Fri: 9:00 AM – 7:00 PM<br>Sat: 10:00 AM – 5:00 PM<br>Sun: By appointment</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Links -->
+                    <h4 style="margin-top: 1rem; margin-bottom: 0.5rem;">Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="Instagram">📷</a>
+                        <a href="#" class="social-link" title="YouTube">▶️</a>
+                        <a href="#" class="social-link" title="Twitter / X">✖️</a>
+                        <a href="#" class="social-link" title="LinkedIn">💼</a>
+                        <a href="#" class="social-link" title="Facebook">📘</a>
+                    </div>
+                </div>
+
+                <!-- Right: Contact Form -->
+                <div class="reveal-right">
+                    <form id="contactForm" novalidate>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="c-name">Full Name *</label>
+                                <input type="text" id="c-name" name="name" required placeholder="Your full name">
+                                <div class="error-msg">This field is required.</div>
+                            </div>
+                            <div class="form-group">
+                                <label for="c-email">Email *</label>
+                                <input type="email" id="c-email" name="email" required placeholder="you@example.com">
+                                <div class="error-msg">Please enter a valid email address.</div>
+                            </div>
+                            <div class="form-group">
+                                <label for="c-phone">Phone</label>
+                                <input type="tel" id="c-phone" name="phone" placeholder="+1 (555) 000-0000">
+                                <div class="error-msg">Please enter a valid phone number.</div>
+                            </div>
+                            <div class="form-group">
+                                <label for="c-subject">Subject *</label>
+                                <select id="c-subject" name="subject" required>
+                                    <option value="">Select a topic</option>
+                                    <option value="sales">Sales Inquiry</option>
+                                    <option value="service">Service & Maintenance</option>
+                                    <option value="testdrive">Test Drive</option>
+                                    <option value="partnership">Partnership</option>
+                                    <option value="media">Media & Press</option>
+                                    <option value="other">Other</option>
+                                </select>
+                                <div class="error-msg">Please select a subject.</div>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="c-message">Message *</label>
+                                <textarea id="c-message" name="message" rows="5" required
+                                    placeholder="Tell us how we can help..."></textarea>
+                                <div class="error-msg">This field is required.</div>
+                            </div>
+                        </div>
+                        <div style="text-align: center; margin-top: var(--space-md);">
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </div>
+                    </form>
+
+                    <!-- Success Message -->
+                    <div class="form-success">
+                        <div style="font-size: 3rem; margin-bottom: 1rem;">✓</div>
+                        <h3>Message Sent!</h3>
+                        <p>Thank you for reaching out. Our team will respond within 24 hours.</p>
+                        <a href="index.html" class="btn btn-outline" style="margin-top: 1.5rem;">Return to Home</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== MAP SECTION ==================== -->
+    <section class="section" style="background: var(--clr-black);">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Visit Our Showroom</h2>
+                <p>Located in the heart of Munich, our flagship showroom welcomes visitors and enthusiasts.</p>
+            </div>
+            <div class="map-container reveal-scale">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2661.0887560702846!2d11.583168!3d48.174356!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479e75fb113695fd%3A0x38e1d8b9c7e80fc8!2sLeopoldstra%C3%9Fe%2C%20Munich!5e0!3m2!1sen!2sde!4v1700000000000"
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                    title="Phantom Motors Headquarters Location"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== GLOBAL SHOWROOMS ==================== -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Global Showrooms</h2>
+                <p>Experience Phantom Motors around the world.</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card reveal antigravity-physics draggable">
+                    <div class="stat-number" style="font-size: 2rem;">🇩🇪</div>
+                    <div class="stat-label">Munich</div>
+                    <p style="font-size: 0.85rem; margin-top: 0.5rem; color: var(--clr-grey-mid);">Headquarters</p>
+                </div>
+                <div class="stat-card reveal antigravity-physics draggable">
+                    <div class="stat-number" style="font-size: 2rem;">🇬🇧</div>
+                    <div class="stat-label">London</div>
+                    <p style="font-size: 0.85rem; margin-top: 0.5rem; color: var(--clr-grey-mid);">Mayfair Gallery</p>
+                </div>
+                <div class="stat-card reveal antigravity-physics draggable">
+                    <div class="stat-number" style="font-size: 2rem;">🇺🇸</div>
+                    <div class="stat-label">New York</div>
+                    <p style="font-size: 0.85rem; margin-top: 0.5rem; color: var(--clr-grey-mid);">Manhattan Showroom
+                    </p>
+                </div>
+                <div class="stat-card reveal antigravity-physics draggable">
+                    <div class="stat-number" style="font-size: 2rem;">🇦🇪</div>
+                    <div class="stat-label">Dubai</div>
+                    <p style="font-size: 0.85rem; margin-top: 0.5rem; color: var(--clr-grey-mid);">DIFC Experience</p>
+                </div>
+                <div class="stat-card reveal antigravity-physics draggable">
+                    <div class="stat-number" style="font-size: 2rem;">🇯🇵</div>
+                    <div class="stat-label">Tokyo</div>
+                    <p style="font-size: 0.85rem; margin-top: 0.5rem; color: var(--clr-grey-mid);">Ginza Atelier</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo">PHANTOM <span>MOTORS</span></a>
+                    <p>Crafting the world's most exhilarating driving machines since 2010. Power. Precision.
+                        Performance.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Explore</h4>
+                    <a href="models.html">Models</a>
+                    <a href="performance.html">Performance</a>
+                    <a href="technology.html">Technology</a>
+                    <a href="gallery.html">Gallery</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <a href="about.html">About Us</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="testdrive.html">Test Drive</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <a href="#">Instagram</a>
+                    <a href="#">YouTube</a>
+                    <a href="#">Twitter / X</a>
+                    <a href="#">LinkedIn</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Phantom Motors. All rights reserved.</p>
+                <p>Designed with precision.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
